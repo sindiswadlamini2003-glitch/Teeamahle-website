@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amahle</title>
+
+    <!-- Soft feminine font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f3e8ff, #e0c3fc);
+            color: #4a2c6d;
+        }
+
+        header {
+            background: linear-gradient(90deg, #c084fc, #e879f9);
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        nav {
+            text-align: center;
+            padding: 12px;
+            background-color: #d8b4fe;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        section {
+            padding: 60px 40px;
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+        }
+
+        h2 {
+            font-weight: 600;
+        }
+
+        footer {
+            background-color: #c084fc;
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+        /* Our Story hidden */
+        #ourStoryContent {
+            display: none;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        .show-button {
+            background-color: transparent;
+            color: #a855f7;
+            border: 2px solid #a855f7;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .show-button:hover {
+            background-color: #a855f7;
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Amahle</h1>
+    <p>Just a pretty girl with big eyes...</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Amahle</h2>
+    <p>she’s just a girl.</p>
+
+    <button class="show-button" onclick="toggleStory()">Our Story</button>
+
+    <div id="ourStoryContent">
+        <p>
+            Amahle was founded on a shared vision between Luyanda Sindiswa Dlamini and Nhlakanipho Lebengu,
+            whose journey began at a boarding school where both were bursary recipients.
+        </p>
+        <p>
+            Their journey evolved into a mission focused on road safety and using technology
+            to create meaningful change and protect lives.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>📞 +27 82 416 4222</p>
+    <p>📞 +27 66 297 0186</p>
+
+    <p>Monday - Saturday: 08h00 - 17h00</p>
+</section>
+
+<footer>
+    <p>© 2026 Amahle</p>
+</footer>
+
+<script>
+    function toggleStory() {
+        const story = document.getElementById('ourStoryContent');
+        story.style.display = story.style.display === 'block' ? 'none' : 'block';
+    }
+</script>
+
+</body>
+</html>
